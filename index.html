@@ -136,6 +136,19 @@ h1{max-width:16ch}
 .sold .card.c-lime{border-color:var(--lime)}
 .sold .card.c-lime p,.sold .card.c-lime .n{color:#1E3A30}
 .sold .card.c-lime .part,.sold .card.c-lime h3 a{color:var(--forest)}
+/* Highlight cards: four light tints that read on both the light and dark page */
+.stats{align-items:stretch}
+.stat{border-radius:20px;padding:24px;min-height:0;justify-content:flex-start;gap:18px;color:#0D211A;border:2px solid rgba(13,33,26,.08)}
+.stat strong{display:block;font:800 clamp(36px,4.2vw,50px)/.95 var(--display);letter-spacing:-.045em}
+.stat .what{display:block;margin-top:12px;font:700 15.5px/1.35 var(--sans)}
+.stat ul{list-style:none;margin:0;padding:16px 0 0;border-top:1.5px solid rgba(13,33,26,.18);display:grid;gap:9px}
+.stat li{font:500 14px/1.4 var(--sans);padding-left:18px;position:relative;color:#1E3A30}
+.stat li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:2px;background:#0D211A}
+.s-teal{background:#9FE0DC}
+.s-lime{background:#B7FD82}
+.s-sky{background:#B9D7F7}
+.s-sand{background:#F6DDA6}
+@media(max-width:560px){.stats{grid-template-columns:minmax(0,1fr)}.stat ul{gap:7px}}
 footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
 .g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .span2{grid-column:span 2}
@@ -172,10 +185,38 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
 <section class="sec" style="padding-top:8px">
   <div class="in">
     <div class="stats" aria-label="Career highlights">
-      <div class="stat c-teal"><strong>8+</strong><span>years in global B2B SaaS and IT sales and pre-sales</span></div>
-      <div class="stat c-lime"><strong>Global 500</strong><span>Fortune Global 500 companies among the enterprise deals I close at IdeaScale</span></div>
-      <div class="stat c-pink"><strong>20+</strong><span>people in the lead research team I built from scratch at Eskimi</span></div>
-      <div class="stat c-forest"><strong>8</strong><span>people in the business development team I lead at Inument</span></div>
+      <div class="stat s-teal">
+        <div><strong>8+</strong><span class="what">years in global B2B SaaS and IT sales</span></div>
+        <ul>
+          <li>Outbound, pre-sales and enterprise sales</li>
+          <li>Quantanite, Eskimi, GrowTech, IdeaScale, Inument</li>
+          <li>Fully remote, across six regions</li>
+        </ul>
+      </div>
+      <div class="stat s-lime">
+        <div><strong>Global 500</strong><span class="what">Fortune Global 500 companies among my IdeaScale deals</span></div>
+        <ul>
+          <li>Full cycle: outbound, demos, RFPs, negotiation</li>
+          <li>Directly with CXOs and procurement teams</li>
+          <li>Innovation management software</li>
+        </ul>
+      </div>
+      <div class="stat s-sky">
+        <div><strong>20+</strong><span class="what">person lead research team I built from scratch at Eskimi</span></div>
+        <ul>
+          <li>Built the outbound pre-sales process</li>
+          <li>Qualified leads for sales teams in six regions</li>
+          <li>ICPs and an opportunity database with global sales</li>
+        </ul>
+      </div>
+      <div class="stat s-sand">
+        <div><strong>8</strong><span class="what">person business development team I lead at Inument</span></div>
+        <ul>
+          <li>Rebuilt outbound sales from the ground up</li>
+          <li>Hiring, 1:1s, pipeline reviews and playbooks</li>
+          <li>AI-based GTM with Clay, Grok and Claude</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
