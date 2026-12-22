@@ -1,5 +1,11 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Imtiaz Ahmed</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Imtiaz Ahmed · Enterprise sales and AI-powered GTM</title>
+<meta name="description" content="Imtiaz Ahmed builds commercial engines for technology companies: enterprise SaaS sales, outbound pipeline, sales teams and AI-powered GTM systems.">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -23,8 +29,6 @@ a{color:inherit}
 .in{max-width:1080px;margin-inline:auto;padding-inline:max(16px,4vw)}
 .mono{font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.08em}
 
-.draft{background:var(--forest);color:var(--lime);padding-block:9px}
-.draft .in{font:400 12px/1.4 var(--mono);letter-spacing:.03em}
 
 /* HERO */
 .hero{background:linear-gradient(180deg,var(--sky-1) 0%,var(--sky-2) 34%,var(--sky-3) 58%,var(--sea-1) 80%,var(--sea-2) 100%);color:var(--lime);border-radius:0 0 0 0;position:relative}
@@ -102,8 +106,6 @@ h2{font:800 clamp(34px,5.6vw,64px)/.98 var(--display);letter-spacing:-.045em;mar
 .copy{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;border-radius:12px;overflow-wrap:anywhere}
 .btn.out{border-color:var(--forest);color:var(--forest);background:transparent}
-.confirm{font-size:14px;border:2px dashed var(--line);border-radius:16px;padding:18px 22px;color:var(--muted);margin-block:28px 56px}
-.confirm b{color:var(--fg)}
 
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){
@@ -114,8 +116,35 @@ code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;bo
 }
 @media(prefers-reduced-motion:reduce){.btn,.card{transition:none}.btn:hover,.card:hover{transform:none}}
 </style>
-
-<div class="draft"><div class="in">DEMO DRAFT · Built only from the LinkedIn PDF. Not final copy. Items to confirm are at the bottom.</div></div>
+<style>
+/* Additions for the AI, builds and products sections */
+h1{max-width:16ch}
+.lede{max-width:46ch}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.card .links a{font:700 15px var(--sans);text-decoration:none;padding:10px 16px;border-radius:10px;background:var(--lime);color:var(--forest)}
+.card .links a.ghost{background:transparent;border:2px solid var(--line);color:var(--fg)}
+.card .links a:hover{transform:translateY(-1px)}
+.build{display:flex;flex-direction:column}
+.build p{flex:1}
+.build .chips{margin-top:16px}
+.stack{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;align-items:baseline}
+.stack .mono{color:var(--muted)}
+.sold .card .n{margin-bottom:18px}
+.sold .card h3 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.sold .card p{font-size:15.5px}
+.sold .card .part{display:block;margin-top:14px;color:var(--fg);font:600 14.5px/1.4 var(--sans)}
+.sold .card.c-lime{border-color:var(--lime)}
+.sold .card.c-lime p,.sold .card.c-lime .n{color:#1E3A30}
+.sold .card.c-lime .part,.sold .card.c-lime h3 a{color:var(--forest)}
+footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.span2{grid-column:span 2}
+.stack>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g4{grid-template-columns:minmax(0,1fr)}.span2{grid-column:auto}}
+</style>
+</head>
+<body>
 
 <header class="hero">
   <div class="in">
@@ -123,17 +152,18 @@ code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;bo
       <span class="logo">Imtiaz Ahmed</span>
       <nav class="pillnav" aria-label="Main">
         <a class="opt" href="#work">What I do</a>
+        <a class="opt" href="#ai">AI</a>
+        <a class="opt" href="#builds">Builds</a>
         <a class="opt" href="#experience">Experience</a>
-        <a class="opt" href="#markets">Markets</a>
         <a class="go" href="#contact">Get in touch</a>
       </nav>
     </div>
     <div class="hero-body">
-      <h1>I sell tech to enterprises. I build the teams that find the buyers.</h1>
-      <p class="lede">Business Growth Manager at IdeaScale, closing global enterprise deals. International Sales Consultant at Inument, leading business development. Dhaka-based, remote, working with the US, Europe and APAC.</p>
+      <h1>I build commercial engines for technology companies.</h1>
+      <p class="lede">8+ years across international B2B SaaS full-cycle sales, enterprise deal execution, outbound pipeline development, sales-team building and AI-powered GTM systems, all done remotely with buyers across the US, Europe, APAC, the Middle East, Africa and LATAM.</p>
       <div class="btns">
         <a class="btn lime" href="#contact">Let's talk</a>
-        <a class="btn line" href="#experience">See my experience</a>
+        <a class="btn line" href="https://github.com/imtiazahd20" rel="noopener">See my AI builds on GitHub</a>
       </div>
     </div>
   </div>
@@ -143,7 +173,7 @@ code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;bo
   <div class="in">
     <div class="stats" aria-label="Career highlights">
       <div class="stat c-teal"><strong>8+</strong><span>years in global B2B SaaS and IT sales and pre-sales</span></div>
-      <div class="stat c-lime"><strong>$50K–250K</strong><span>ARR range of the enterprise accounts I manage at IdeaScale</span></div>
+      <div class="stat c-lime"><strong>Global 500</strong><span>Fortune Global 500 companies among the enterprise deals I close at IdeaScale</span></div>
       <div class="stat c-pink"><strong>20+</strong><span>people in the lead research team I built from scratch at Eskimi</span></div>
       <div class="stat c-forest"><strong>8</strong><span>people in the business development team I lead at Inument</span></div>
     </div>
@@ -153,13 +183,58 @@ code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;bo
 <section class="sec" id="work">
   <div class="in">
     <span class="eyebrow mono">What I do</span>
-    <h2>Full-cycle enterprise sales, with the process behind it.</h2>
-    <p class="sub">I work on both sides of a sale: closing the deal, and building the system that creates the pipeline.</p>
+    <h2>My last 5 years at a glance.</h2>
+    <p class="sub">Outbound has been the thread through my career, from lead research to closing global enterprise deals, with AI running through all of it.</p>
     <div class="grid4">
-      <div class="card"><span class="n mono">Close</span><h3>Close enterprise deals</h3><p>Outbound, tailored demos, RFPs and RFIs, pricing and contract negotiation, then a clean handover to onboarding. Fortune 500 accounts included.</p></div>
-      <div class="card"><span class="n mono">Build</span><h3>Build outbound from zero</h3><p>ICP, account research, messaging for each persona, and a tech stack that scales outreach across six regions.</p></div>
-      <div class="card"><span class="n mono">Lead</span><h3>Lead and coach sales teams</h3><p>Hiring, 1:1s, pipeline reviews, onboarding, playbooks and qualification frameworks, with reporting leadership can act on.</p></div>
-      <div class="card"><span class="n mono">Automate</span><h3>Bring AI into sales work</h3><p>Call analysis, coaching, CRM documentation, enablement and workflow automation across the sales team.</p></div>
+      <div class="card"><span class="n mono">01 · Close</span><h3>Enterprise sales, end to end</h3><p>At IdeaScale I own the full sales cycle for innovation management software, from outbound prospecting and tailored demos to RFPs, pricing and contract negotiation, through to a clean handover to onboarding.</p></div>
+      <div class="card"><span class="n mono">02 · Win</span><h3>Global enterprise deals</h3><p>Closing deals with large organisations, Fortune Global 500 companies included, working directly with CXOs and procurement teams across the US, Europe, APAC, the Middle East, Africa and LATAM.</p></div>
+      <div class="card"><span class="n mono">03 · Automate</span><h3>AI-powered selling</h3><p>Using AI across the sales cycle for account research, persona messaging and CRM documentation, and bringing it into a team's daily sales work.</p></div>
+      <div class="card"><span class="n mono">04 · Build</span><h3>Outbound built from zero</h3><p>Rebuilt outbound sales from the ground up at Inument, and earlier built Eskimi's outbound pre-sales process across six regions.</p></div>
+      <div class="card"><span class="n mono">05 · Lead</span><h3>Team building and leadership</h3><p>Built a 20+ person lead research team from scratch at Eskimi; today I lead and coach Inument's 8-person business development team through hiring, pipeline reviews, playbooks and qualification frameworks.</p></div>
+      <div class="card"><span class="n mono">06 · Launch</span><h3>Go-to-market launches</h3><p>Supported the launch of new products, including FlexiBar, an AI announcement bar app for Shopify stores.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft" id="ai">
+  <div class="in">
+    <span class="eyebrow mono">How I use AI</span>
+    <h2>AI in every part of the sales cycle.</h2>
+    <p class="sub">I use AI to find the right buyers faster, reach them with better messages, keep sales operations clean, and build working product prototypes.</p>
+    <div class="g4">
+      <div class="card"><span class="n mono">Research</span><h3>Product and market research</h3><p>Research markets, competitors and accounts, then turn the findings into ICPs, buyer personas and positioning.</p></div>
+      <div class="card"><span class="n mono">Outbound</span><h3>Outreach and outbound</h3><p>AI-assisted account research, ICP prospecting and enrichment with Grok, and personalised messaging for each persona, run at scale across six regions.</p></div>
+      <div class="card"><span class="n mono">Workflows</span><h3>Sales workflows</h3><p>GTM automation with Clay, CRM documentation, enablement content and workflow automation; led AI adoption in a business development team.</p></div>
+      <div class="card"><span class="n mono">Build</span><h3>Prototyping and building</h3><p>Take an idea from roadmap to a live product with Claude as my pair programmer, and build AI features (Gemini, OpenAI) into the products.</p></div>
+    </div>
+    <div class="stack">
+      <div><span class="mono">AI</span><ul class="chips" style="margin:0"><li>Claude</li><li>Gemini</li><li>OpenAI</li><li>Grok</li></ul></div>
+      <div><span class="mono">GTM automation</span><ul class="chips" style="margin:0"><li>Clay</li></ul></div>
+      <div><span class="mono">Build</span><ul class="chips" style="margin:0"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vercel</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="builds">
+  <div class="in">
+    <span class="eyebrow mono">AI builds</span>
+    <h2>Working products, built by vibe coding.</h2>
+    <p class="sub">Real, running apps with databases, security rules, automated tests and live deployments. I set the product direction; Claude and I write, test and ship the code together.</p>
+    <div class="two">
+      <div class="card build">
+        <span class="n mono">Live · Innovation management</span>
+        <h3>InnovationFlow AI</h3>
+        <p>An AI-powered platform for running innovation challenges and hackathons. Google Gemini drafts a full challenge kit (brief, judging rubric, eligibility, team rules and announcements); teams then collect ideas, judge and rank them in one place. Database security rules on every table and 200+ automated tests.</p>
+        <ul class="chips"><li>Next.js</li><li>Supabase</li><li>Gemini</li><li>Vercel</li></ul>
+        <div class="links"><a href="https://innovationflow-ai.vercel.app" rel="noopener">Live demo</a><a class="ghost" href="https://github.com/imtiazahd20/innovationflow-ai" rel="noopener">Code</a></div>
+      </div>
+      <div class="card build">
+        <span class="n mono">Live · Enterprise AI</span>
+        <h3>NEXORA AI</h3>
+        <p>An enterprise AI workspace: a company assistant that answers from internal documents with citations, runs AI agent teams and automates workflows with a human approval step. Roles, separate workspaces, an audit log and sandbox connectors for Slack, Jira, Google, Microsoft 365, Salesforce and SAP.</p>
+        <ul class="chips"><li>Next.js</li><li>OpenAI</li><li>RAG</li><li>Docker</li></ul>
+        <div class="links"><a href="https://nexora-ai-one-rho.vercel.app" rel="noopener">Live demo</a><a class="ghost" href="https://github.com/imtiazahd20/nexora-ai" rel="noopener">Code</a></div>
+      </div>
     </div>
   </div>
 </section>
@@ -174,16 +249,16 @@ code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;bo
         <div class="when">Nov 2023 – now<br><b>Current</b></div>
         <div>
           <h3>Business Growth Manager, Global Enterprise Sales · IdeaScale</h3>
-          <p>Run the full enterprise sales cycle for global accounts in the innovation management space, working with CXOs and procurement. Joined as Associate Business Growth Manager and moved into the full role in April 2024.</p>
-          <ul class="chips"><li>Outbound</li><li>Demos</li><li>RFPs / RFIs</li><li>Negotiation</li><li>Upsell</li></ul>
+          <p>Run the full enterprise sales cycle for global accounts in the innovation management space, Fortune Global 500 companies included, working with CXOs and procurement. Joined as Associate Business Growth Manager and moved into the full role in April 2024.</p>
+          <ul class="chips"><li>Outbound</li><li>Demos</li><li>RFPs / RFIs</li><li>Negotiation</li><li>AI-backed outreach</li></ul>
         </div>
       </div>
       <div class="role now">
         <div class="when">Aug 2024 – now<br><b>Current</b></div>
         <div>
           <h3>International Sales Consultant · Inument</h3>
-          <p>Inument provides tech staff augmentation and custom software development from Singapore, with an engineering hub in Dhaka. I rebuilt outbound sales from the ground up, lead the 8-person business development team, and supported the go-to-market launch of Flexibar, a Shopify product.</p>
-          <ul class="chips"><li>Team leadership</li><li>Sales playbooks</li><li>CRM hygiene</li><li>AI adoption</li><li>GTM</li></ul>
+          <p>Inument provides tech staff augmentation and custom software development from Singapore, with an engineering hub in Dhaka. I rebuilt outbound sales from the ground up, run AI-based GTM with Clay, ChatGPT, Claude and Grok, lead the 8-person business development team, and supported the go-to-market launch of FlexiBar and Hire-a-Mind.</p>
+          <ul class="chips"><li>Team leadership</li><li>Sales playbooks</li><li>Clay</li><li>AI adoption</li><li>GTM</li></ul>
         </div>
       </div>
       <div class="role">
@@ -212,11 +287,28 @@ code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;bo
   </div>
 </section>
 
+<section class="sec sold" id="sold">
+  <div class="in">
+    <span class="eyebrow mono">What I've sold</span>
+    <h2>Products and services I've taken to market.</h2>
+    <p class="sub">Some of the products and services I've sold and taken to market over the past five years.</p>
+    <div class="g4">
+      <div class="card span2 c-lime"><span class="n mono">SaaS · Current</span><h3><a href="https://ideascale.com" rel="noopener">IdeaScale</a></h3><p>Innovation management software: crowdsourced idea communities used by enterprises and governments. I run the full enterprise sales cycle, from outbound prospecting and tailored demos to RFPs and contract negotiation, with CXOs and procurement teams across six regions.</p><span class="part">Global enterprise sales · Fortune Global 500 companies included</span></div>
+      <div class="card"><span class="n mono">Services · Current</span><h3><a href="https://inument.com" rel="noopener">Inument</a></h3><p>Tech staff augmentation and custom software engineering, from Singapore with an engineering hub in Dhaka.</p><span class="part">Rebuilt outbound; lead the BD team</span></div>
+      <div class="card"><span class="n mono">BPO</span><h3>Risovia</h3><p>BPO services for global tech companies, by Inument.</p><span class="part">Sales and business development</span></div>
+      <div class="card"><span class="n mono">Marketing</span><h3>Kinetix</h3><p>Digital and creative marketing services for global companies.</p><span class="part">Sales and business development</span></div>
+      <div class="card"><span class="n mono">AI SaaS</span><h3><a href="https://www.capterra.com/p/10056790/Hire-a-Mind/" rel="noopener">Hire-a-Mind</a></h3><p>AI hiring intelligence: AI job descriptions, resume screening and ranking, AI interviews and candidate scoring.</p><span class="part">Sales and go-to-market</span></div>
+      <div class="card"><span class="n mono">Shopify app</span><h3><a href="https://apps.shopify.com/flexibar" rel="noopener">FlexiBar</a></h3><p>AI announcement bar app for Shopify stores, by Shopiment.</p><span class="part">Go-to-market launch</span></div>
+      <div class="card"><span class="n mono">AdTech</span><h3><a href="https://www.eskimi.com" rel="noopener">Eskimi</a></h3><p>Programmatic advertising platform (DSP): display, video, audio, CTV and DOOH across 30+ markets.</p><span class="part">Built outbound pre-sales and a 20+ person research team</span></div>
+    </div>
+  </div>
+</section>
+
 <section class="sec band" id="markets">
   <div class="in">
     <span class="eyebrow mono">Markets and tools</span>
     <h2>Global by default, fully remote.</h2>
-    <p class="sub">I'm comfortable working across time zones with US, European and APAC clients.</p>
+    <p class="sub">I'm comfortable working across time zones with clients in the US, Europe, APAC, the Middle East, Africa and LATAM.</p>
     <div class="two">
       <div class="panel">
         <h3>Where I sell</h3>
@@ -225,7 +317,9 @@ code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;bo
       </div>
       <div class="panel">
         <h3>What I run it with</h3>
-        <span class="tl mono" style="margin-top:14px">CRM</span>
+        <span class="tl mono" style="margin-top:14px">AI and GTM automation</span>
+        <ul class="chips"><li>Clay</li><li>Grok</li><li>Claude</li><li>ChatGPT</li></ul>
+        <span class="tl mono">CRM</span>
         <ul class="chips"><li>HubSpot</li><li>Pipedrive</li></ul>
         <span class="tl mono">Prospecting and data</span>
         <ul class="chips"><li>Sales Navigator</li><li>ZoomInfo</li><li>Apollo</li><li>Cognism</li><li>Xpandi</li></ul>
@@ -240,18 +334,20 @@ code{font:500 15px var(--mono);background:rgba(13,33,26,.1);padding:14px 18px;bo
   <div class="in">
     <div class="cta">
       <h2>Hiring, partnering or just connecting?</h2>
-      <p>I'm open to international and remote conversations in enterprise sales, business development and go-to-market.</p>
+      <p>I'm open to international and remote conversations in enterprise sales, sales leadership and go-to-market.</p>
       <div class="copy">
         <code id="mail">imtiaz.ahd20@gmail.com</code>
         <button class="btn dark" id="copyBtn" type="button">Copy email</button>
         <a class="btn out" href="https://www.linkedin.com/in/imtiazahd" rel="noopener">LinkedIn</a>
+        <a class="btn out" href="https://github.com/imtiazahd20" rel="noopener">GitHub</a>
       </div>
-    </div>
-    <div class="confirm">
-      <b>To confirm before this becomes real copy:</b> the years-of-experience figure (LinkedIn says 8+, your project notes say 7+); whether any named IdeaScale customers were your own accounts; any deal or quota numbers; and how Inument should be labelled alongside IdeaScale.
     </div>
   </div>
 </section>
+
+<footer>
+  <div class="in">Imtiaz Ahmed · Dhaka, Bangladesh · Working remotely with teams worldwide</div>
+</footer>
 
 <script>
 document.getElementById('copyBtn').addEventListener('click',function(){
@@ -262,4 +358,5 @@ document.getElementById('copyBtn').addEventListener('click',function(){
 });
 </script>
 
-</body></html>
+</body>
+</html>
