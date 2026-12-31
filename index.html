@@ -253,11 +253,12 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
 .legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:currentColor}
 .legend .r-deal{color:var(--lime)}.legend .r-pipe{color:var(--teal)}.legend .r-res{color:#E9B6C2}
 .reglist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}
-.reglist li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;background:#0F271F;border-radius:12px;padding:10px 14px}
-.reglist b{color:#EAF6E6;font-weight:700;font-size:15px}
+.reglist li{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"r t" "c t";gap:2px 10px;align-items:center;background:#0F271F;border-radius:12px;padding:10px 14px}
+.reglist b{grid-area:r;color:#EAF6E6;font-weight:700;font-size:15px}
 .reglist span{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:5px 8px;border-radius:7px;color:var(--forest)}
 .reglist .r-deal{background:var(--lime)}.reglist .r-pipe{background:var(--teal)}.reglist .r-res{background:#E9B6C2}
-.reglist em{font-style:normal;font-size:12.5px;color:#A9C0B3;min-width:62px;text-align:right}
+.reglist em{grid-area:c;font-style:normal;font-size:12.5px;color:#A9C0B3}
+.reglist span{grid-area:t}
 .avail{background:var(--lime);border-color:var(--lime)}
 .avail .k{color:#1E3A30}.avail h3{color:var(--forest)}
 .facts{list-style:none;margin:auto 0 0;padding:0;display:grid;gap:8px}
@@ -623,11 +624,11 @@ a.lk:hover{background:rgba(13,33,26,.14)}
         <span class="k mono">07 · Where I've sold</span>
         <div class="legend"><span class="r-deal">Enterprise deals</span><span class="r-pipe">Outbound pipeline</span><span class="r-res">Lead research</span></div>
         <ul class="reglist">
-          <li><b>North America</b><span class="r-deal">Enterprise deals</span><em>IdeaScale</em></li>
-          <li><b>Europe</b><span class="r-deal">Enterprise deals</span><em>IdeaScale</em></li>
-          <li><b>APAC</b><span class="r-deal">Enterprise deals</span><em>IdeaScale</em></li>
-          <li><b>Middle East</b><span class="r-pipe">Outbound pipeline</span><em>IdeaScale</em></li>
-          <li><b>Australia</b><span class="r-pipe">Outbound pipeline</span><em>IdeaScale</em></li>
+          <li><b>North America</b><span class="r-deal">Enterprise deals</span><em>IdeaScale · Inument Group · Eskimi</em></li>
+          <li><b>Europe</b><span class="r-deal">Enterprise deals</span><em>IdeaScale · Inument Group · Eskimi</em></li>
+          <li><b>APAC</b><span class="r-deal">Enterprise deals</span><em>IdeaScale · Inument Group · Eskimi</em></li>
+          <li><b>Middle East</b><span class="r-pipe">Outbound pipeline</span><em>IdeaScale · Inument Group · Eskimi</em></li>
+          <li><b>Australia</b><span class="r-pipe">Outbound pipeline</span><em>IdeaScale · Inument Group · Eskimi</em></li>
           <li><b>Africa</b><span class="r-res">Lead research</span><em>Eskimi</em></li>
           <li><b>LATAM</b><span class="r-res">Lead research</span><em>Eskimi</em></li>
         </ul>
