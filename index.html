@@ -157,6 +157,10 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
 @media(max-width:560px){.g4{grid-template-columns:minmax(0,1fr)}.span2{grid-column:auto}}
 </style>
 <style>
+/* hero tagline */
+.tagline{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0}
+.tagline span{font:700 13.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--lime);background:var(--forest);padding:10px 14px;border-radius:10px;box-shadow:0 0 0 2px rgba(162,251,98,.55),0 6px 18px rgba(13,33,26,.3)}
+@media(max-width:560px){.tagline span{font-size:11.5px;padding:8px 10px}}
 /* v3: deeper sections — achievements, pipeline engine, deal cycle, build specs, skills, education */
 .ach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
 .ach li{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:24px 24px 24px 64px;position:relative;font-size:16px;line-height:1.5;color:var(--muted)}
@@ -221,7 +225,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
       </nav>
     </div>
     <div class="hero-body">
-      <p class="mono" style="color:var(--lime);margin:0 0 18px;text-shadow:0 1px 10px rgba(13,33,26,.45)">Build-and-Sell GTM Leader · Innovation Management SaaS · AI Pipeline Engines · Full-Cycle Closer</p>
+      <p class="tagline"><span>Build-and-Sell GTM Leader</span><span>Innovation Management SaaS</span><span>AI Pipeline Engines</span><span>Full-Cycle Closer</span></p>
       <h1>I build the pipeline, close the deal and ship the prototype.</h1>
       <p class="lede">8+ years in global B2B SaaS and IT services sales. I sold innovation management software at IdeaScale end to end to Fortune Global 500 buyers, built Inument Solutions' international outbound function from zero, took four new verticals from 0 to 1, and I build my own AI pipeline engines and working product prototypes.</p>
       <div class="btns">
