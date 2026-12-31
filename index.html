@@ -157,6 +157,19 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
 @media(max-width:560px){.g4{grid-template-columns:minmax(0,1fr)}.span2{grid-column:auto}}
 </style>
 <style>
+/* photos */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero-grid h1{font-size:clamp(44px,6.2vw,86px)}
+.hero-grid .lede{margin-top:clamp(28px,4vw,48px)}
+.portrait{margin:0;position:relative}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:28px;border:4px solid var(--lime);box-shadow:10px 10px 0 var(--extrude-deep);transform:rotate(1.5deg)}
+.portrait figcaption{position:absolute;left:-14px;bottom:22px;background:var(--forest);color:var(--lime);font:700 13px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:10px 14px;border-radius:10px;box-shadow:0 0 0 2px rgba(162,251,98,.55)}
+.room{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.shot{margin:0;background:var(--card);border:2px solid var(--line);border-radius:24px;overflow:hidden}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 45%}
+.shot figcaption{padding:18px 22px 20px;font-size:15.5px;color:var(--muted);line-height:1.5}
+.shot figcaption b{display:block;color:var(--fg);font:700 18px/1.2 var(--display);letter-spacing:-.02em;margin-bottom:4px}
+@media(max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr)}.portrait{max-width:340px;order:-1}.portrait figcaption{left:12px}.room{grid-template-columns:minmax(0,1fr)}}
 /* hero tagline */
 .tagline{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0}
 .tagline span{font:700 13.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--lime);background:var(--forest);padding:10px 14px;border-radius:10px;box-shadow:0 0 0 2px rgba(162,251,98,.55),0 6px 18px rgba(13,33,26,.3)}
@@ -225,6 +238,8 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
       </nav>
     </div>
     <div class="hero-body">
+      <div class="hero-grid">
+        <div>
       <p class="tagline"><span>Build-and-Sell GTM Leader</span><span>Innovation Management SaaS</span><span>AI Pipeline Engines</span><span>Full-Cycle Closer</span></p>
       <h1>I build the pipeline, close the deal and ship the prototype.</h1>
       <p class="lede">8+ years in global B2B SaaS and IT services sales. I sold innovation management software at IdeaScale end to end to Fortune Global 500 buyers, built Inument Solutions' international outbound function from zero, took four new verticals from 0 to 1, and I build my own AI pipeline engines and working product prototypes.</p>
@@ -232,6 +247,9 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
         <a class="btn lime" href="#contact">Let's talk</a>
         <a class="btn line" href="https://github.com/imtiazahd20" target="_blank" rel="noopener noreferrer">See my AI builds on GitHub</a>
         <a class="btn line" href="https://www.linkedin.com/in/imtiazahd" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+      </div>
+        </div>
+        <figure class="portrait"><img src="images/portrait.jpg" alt="Imtiaz Ahmed working on a laptop at a café table" width="1178" height="1600"><figcaption>Always learning · Always grinding</figcaption></figure>
       </div>
     </div>
   </div>
@@ -464,7 +482,19 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
   </div>
 </section>
 
-<section class="sec sold soft" id="sold">
+<section class="sec soft" id="room">
+  <div class="in">
+    <span class="eyebrow mono">In the room</span>
+    <h2>Coaching teams, not just closing deals.</h2>
+    <p class="sub">I build sales teams as much as pipeline: training, sharing what works and standing in front of the people I lead.</p>
+    <div class="room">
+      <figure class="shot"><img src="images/session.jpg" alt="Imtiaz presenting 'Running High-Impact Discovery Calls with CXOs' to the Inument team" width="1464" height="1092" loading="lazy"><figcaption><b>Running High-Impact Discovery Calls with CXOs</b>A knowledge-sharing session I led for the Inument business team, covering discovery frameworks and qualification.</figcaption></figure>
+      <figure class="shot"><img src="images/stage.jpg" alt="Imtiaz speaking on stage with his team" width="1686" height="842" loading="lazy"><figcaption><b>On stage with the team</b>Speaking alongside the team I worked with.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec sold" id="sold">
   <div class="in">
     <span class="eyebrow mono">What I've sold</span>
     <h2>Products and services I've taken to market.</h2>
