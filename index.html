@@ -286,6 +286,15 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 .regnote{margin:auto 0 0;padding-top:12px;border-top:1px solid #21483A;font-size:15px;color:#A9C0B3}
 .regnote b{color:#EAF6E6}
 @media(max-width:720px){.reglist{grid-auto-flow:row;grid-template-rows:none}.mini.m3{grid-template-columns:minmax(0,1fr)}}
+/* compact section heads */
+.sec{padding-block:clamp(40px,4.6vw,64px)}
+.head{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:14px clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(22px,2.6vw,32px)}
+.head h2{font-size:clamp(30px,3.6vw,50px);margin:0;max-width:none}
+.head .eyebrow{margin-bottom:12px}
+.head .sub{margin:0;max-width:none;font-size:17px;padding-bottom:4px}
+.card .n{margin-bottom:14px}
+.card{padding:22px}
+@media(max-width:860px){.head{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -361,9 +370,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec" id="work">
   <div class="in">
-    <span class="eyebrow mono">What I do</span>
-    <h2>My last 5 years at a glance.</h2>
-    <p class="sub">Outbound has been the thread through my career, from lead research to closing global enterprise deals, with AI running through all of it.</p>
+    <div class="head"><div><span class="eyebrow mono">What I do</span>
+      <h2>My last 5 years at a glance.</h2></div>
+      <p class="sub">Outbound has been the thread through my career, from lead research to closing global enterprise deals, with AI running through all of it.</p>
+    </div>
     <div class="grid4">
       <div class="card"><span class="n mono">01 · Close</span><h3>Full-cycle enterprise selling</h3><p>Discovery, tailored demos, executive value-based proposals, RFP and RFI responses, pricing and contract negotiation, then a clean handover to customer success and nurture for upsell.</p></div>
       <div class="card"><span class="n mono">02 · Category</span><h3>Innovation management SaaS</h3><p>Sold IdeaScale's innovation platform to innovation leaders, CXOs and procurement at Fortune Global 500 organizations, and fed buyer feedback into pricing and the product roadmap.</p></div>
@@ -377,9 +387,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec soft" id="achievements">
   <div class="in">
-    <span class="eyebrow mono">Selected achievements</span>
-    <h2>What I've delivered.</h2>
-    <p class="sub">The results I'd point a hiring manager to first.</p>
+    <div class="head"><div><span class="eyebrow mono">Selected achievements</span>
+      <h2>What I've delivered.</h2></div>
+      <p class="sub">The results I'd point a hiring manager to first.</p>
+    </div>
     <ol class="ach">
       <li><b>Closed USD 30K–250K ARR deals</b> selling innovation management SaaS at IdeaScale end to end, with Fortune Global 500 organizations including Manulife (John Hancock), Coca-Cola and SCB Thailand.</li>
       <li><b>Built Inument Solutions' international outbound function from zero</b> with no playbook to inherit, then hired and now lead its 8-person BDR/SDR team.</li>
@@ -395,9 +406,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec band" id="engine">
   <div class="in">
-    <span class="eyebrow mono">How my pipeline engine works</span>
-    <h2>Signals in, signed deals out.</h2>
-    <p class="sub">The outbound system I built at Inument and run myself. Each step is a tool I set up and maintain, not a vendor I hand off to.</p>
+    <div class="head"><div><span class="eyebrow mono">How my pipeline engine works</span>
+      <h2>Signals in, signed deals out.</h2></div>
+      <p class="sub">The outbound system I built at Inument and run myself. Each step is a tool I set up and maintain, not a vendor I hand off to.</p>
+    </div>
     <div class="flow">
       <div class="step"><h3>Define the ICP</h3><p>Pick the segments, company sizes, regions and buying roles worth chasing, from win/loss data and buyer conversations.</p><ul class="chips"><li>ICP</li><li>Personas</li><li>Win/loss</li></ul></div>
       <div class="step"><h3>Catch the signal</h3><p>Pull accounts showing intent: new hires in key roles, fresh funding, job changes of past buyers, and tech-stack changes.</p><ul class="chips"><li>Clay</li><li>Scrapers</li><li>APIs</li></ul></div>
@@ -414,9 +426,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec" id="deals">
   <div class="in">
-    <span class="eyebrow mono">How I run an enterprise deal</span>
-    <h2>From first call to signed contract.</h2>
-    <p class="sub">The full cycle I owned at IdeaScale on multi-stakeholder, Fortune Global 500 deals, with innovation leaders, CXOs and procurement in the room.</p>
+    <div class="head"><div><span class="eyebrow mono">How I run an enterprise deal</span>
+      <h2>From first call to signed contract.</h2></div>
+      <p class="sub">The full cycle I owned at IdeaScale on multi-stakeholder, Fortune Global 500 deals, with innovation leaders, CXOs and procurement in the room.</p>
+    </div>
     <div class="cycle">
       <div><span class="mono">01</span><h3>Prospect</h3><p>AI-supported outbound across the US, Europe, the Middle East, Asia and Australia.</p></div>
       <div><span class="mono">02</span><h3>Discover</h3><p>Map the innovation program, the stakeholders, the budget and how they decide.</p></div>
@@ -431,9 +444,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec soft" id="builds">
   <div class="in">
-    <span class="eyebrow mono">AI builds</span>
-    <h2>Working products, built by vibe coding.</h2>
-    <p class="sub">Real, running apps with databases, security rules, automated tests and live deployments. I define the product and features; Claude writes, reviews and tests the code with me. Working prototypes, not commercial products.</p>
+    <div class="head"><div><span class="eyebrow mono">AI builds</span>
+      <h2>Working products, built by vibe coding.</h2></div>
+      <p class="sub">Real, running apps with databases, security rules, automated tests and live deployments. I define the product and features; Claude writes, reviews and tests the code with me. Working prototypes, not commercial products.</p>
+    </div>
     <div class="two" style="grid-template-columns:minmax(0,1fr)">
       <div class="card build">
         <span class="n mono">Live · Hackathons and innovation challenges</span>
@@ -475,9 +489,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec" id="experience">
   <div class="in">
-    <span class="eyebrow mono">Experience</span>
-    <h2>From lead research to enterprise sales and team leadership.</h2>
-    <p class="sub">Eight-plus years, one thread: finding the right buyers and turning conversations into revenue.</p>
+    <div class="head"><div><span class="eyebrow mono">Experience</span>
+      <h2>From lead research to enterprise sales and team leadership.</h2></div>
+      <p class="sub">Eight-plus years, one thread: finding the right buyers and turning conversations into revenue.</p>
+    </div>
     <div class="roles">
       <div class="role now">
         <div class="when">Oct 2024 – now<br><b>Current</b></div>
@@ -549,9 +564,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec soft" id="room">
   <div class="in">
-    <span class="eyebrow mono">In the room</span>
-    <h2>Coaching teams, not just closing deals.</h2>
-    <p class="sub">I build sales teams as much as pipeline: training, sharing what works and standing in front of the people I lead.</p>
+    <div class="head"><div><span class="eyebrow mono">In the room</span>
+      <h2>Coaching teams, not just closing deals.</h2></div>
+      <p class="sub">I build sales teams as much as pipeline: training, sharing what works and standing in front of the people I lead.</p>
+    </div>
     <div class="room">
       <figure class="shot"><img src="images/session.jpg" alt="Imtiaz presenting 'Running High-Impact Discovery Calls with CXOs' to the Inument team" width="1464" height="1092" loading="lazy"><figcaption><b>Running High-Impact Discovery Calls with CXOs</b>A knowledge-sharing session I led for the Inument business team, covering discovery frameworks and qualification.</figcaption></figure>
       <figure class="shot"><img src="images/stage.jpg" alt="Imtiaz speaking on stage with his team" width="1686" height="842" loading="lazy"><figcaption><b>On stage with the team</b>Speaking alongside the team I worked with.</figcaption></figure>
@@ -561,9 +577,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec sold" id="sold">
   <div class="in">
-    <span class="eyebrow mono">What I've sold</span>
-    <h2>Products and services I've taken to market.</h2>
-    <p class="sub">The products and services I've sold and taken to market over the past five years.</p>
+    <div class="head"><div><span class="eyebrow mono">What I've sold</span>
+      <h2>Products and services I've taken to market.</h2></div>
+      <p class="sub">The products and services I've sold and taken to market over the past five years.</p>
+    </div>
     <div class="g4">
       <div class="card span2 c-lime"><span class="n mono">SaaS · Innovation management</span><h3><a href="https://ideascale.com" target="_blank" rel="noopener noreferrer">IdeaScale</a></h3><p>Innovation management software for enterprises and governments: idea communities, innovation challenges, hackathons and ideation campaigns. I ran the full enterprise sales cycle with innovation leaders, CXOs and procurement teams.</p><span class="part">USD 30K–250K ARR deals · Fortune Global 500 buyers</span></div>
       <div class="card span2"><span class="n mono">Services · Current</span><h3><a href="https://inument.com" target="_blank" rel="noopener noreferrer">Inument Solutions</a></h3><p>AI transformation, custom software development and tech staff augmentation, from Singapore with an engineering hub in Dhaka.</p><span class="part">Built international GTM and business development from zero</span></div>
@@ -578,9 +595,10 @@ a.lk:hover{background:rgba(13,33,26,.14)}
 
 <section class="sec band" id="toolkit">
   <div class="in">
-    <span class="eyebrow mono">Toolkit</span>
-    <h2>Skills, tools and markets.</h2>
-    <p class="sub">What I bring to a GTM team, the stack I run it on, and where I've sold.</p>
+    <div class="head"><div><span class="eyebrow mono">Toolkit</span>
+      <h2>Skills, tools and markets.</h2></div>
+      <p class="sub">What I bring to a GTM team, the stack I run it on, and where I've sold.</p>
+    </div>
     <div class="bento">
       <div class="tile t-2">
         <span class="k mono">01 · Building go-to-market</span>
